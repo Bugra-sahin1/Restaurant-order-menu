@@ -1,3 +1,3 @@
 function openHomePage() {
-    window.location.href("Group3/index/index.html")
+    window.location.href = "../index/index.html";
 }

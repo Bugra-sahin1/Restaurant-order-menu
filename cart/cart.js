@@ -48,11 +48,11 @@ function confirmorder(){
         form.innerHTML += '<input type="hidden" name="foodName[]" value="'+ foodName + '">';
         form.innerHTML += '<input type="hidden" name="price[]" value ="'+ price + '">';
         form.innerHTML += '<input type="hidden" name="quantity[]" value ="'+ quantity + '">';
-
+    }
     document.getElementById("tablenumber").value = tablenumber;
     document.getElementById("orderform").submit();
 
-}
+
 }
 
 
